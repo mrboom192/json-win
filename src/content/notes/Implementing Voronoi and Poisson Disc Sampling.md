@@ -24,4 +24,5 @@ $$
 
 [Lambert's Cosine Law](https://en.wikipedia.org/wiki/Lambert%27s_cosine_law)
 
-W
+
+Water level can be adjusted by taking the absolute "lowest" possible distance from a point of land to the core, then adding sea level from there.
