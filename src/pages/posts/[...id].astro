@@ -35,6 +35,7 @@ const { post } = Astro.props;
 const { Content } = await render(post);
 
 const postColor = post.data.color;
+const sketchfabModel = post.data.titleSketchfabModel;
 ---
 
 <Layout
@@ -55,13 +56,21 @@ const postColor = post.data.color;
         class:list={[
           "post-header",
           {
-            "with-image": post.data.image && !post.data.titleModel,
-            "with-model": post.data.titleModel,
+            "with-image": post.data.image && !post.data.titleModel && !sketchfabModel,
+            "with-model": post.data.titleModel || sketchfabModel,
           },
         ]}
       >
         {
-          post.data.titleModel ? (
+          sketchfabModel ? (
+            <iframe
+              class="sketchfab-model"
+              title={`Interactive 3D model for ${post.data.title}`}
+              src={`https://sketchfab.com/models/${sketchfabModel}/embed`}
+              loading="lazy"
+              allowfullscreen
+            ></iframe>
+          ) : post.data.titleModel ? (
             <title-model-viewer
               src={post.data.titleModel}
               rotation={post.data.titleModelRotation}
@@ -155,10 +164,15 @@ const postColor = post.data.color;
     gap: 2rem;
   }
 
-  title-model-viewer {
+  title-model-viewer,
+  .sketchfab-model {
     display: block;
     width: 15rem;
     height: 15rem;
+  }
+
+  .sketchfab-model {
+    border: 0;
   }
 
   .cover {
@@ -182,7 +196,8 @@ const postColor = post.data.color;
       grid-template-columns: var(--mobile-model-size) minmax(0, 1fr);
     }
 
-    .with-model title-model-viewer {
+    .with-model title-model-viewer,
+    .with-model .sketchfab-model {
       width: var(--mobile-model-size);
       height: var(--mobile-model-size);
     }

@@ -21,6 +21,7 @@ const postCollection = (base: string) =>
         image: image().optional(),
         imageAlt: z.string().default(""),
         titleModel: z.string().optional(),
+        titleSketchfabModel: z.string().regex(/^[0-9a-f]{32}$/).optional(),
         titleModelRotation: z.number().finite().default(0),
         titleModelZoom: z.number().finite().min(0.25).max(4).default(1),
         titleModelWireframe: z.boolean().default(false),
