@@ -5,6 +5,7 @@ description: A 30-day C++17 coding interview plan with linked practice problems 
 color: "#EA4335"
 draft: false
 titleModel: /models/google-logo.glb
+titleModelZoom: 0.75
 ---
 
 Spend the first 25 days building up your data structures and algorithms practice, then use the last five for timed interviews and targeted review. Budget about 2.5–4 hours a day and use C++17 throughout. This is an independent study plan for Google L4 interview prep.
