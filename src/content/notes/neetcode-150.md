@@ -2,6 +2,9 @@
 title: NeetCode 150
 date: 2026-12-10
 description: All 150 NeetCode practice problems grouped by topic.
+color: "#F97316"
+titleModel: /models/sparkle-emoji-3d.glb
+titleModelZoom: 0.65
 ---
 
 The [NeetCode 150 practice list](https://neetcode.io/practice/practice/neetcode150) groups coding interview problems by topic. Use the list below to jump straight to each problem.
@@ -209,3 +212,5 @@ The [NeetCode 150 practice list](https://neetcode.io/practice/practice/neetcode1
 - [Pow(x, n)](https://neetcode.io/problems/pow-x-n/)
 - [Multiply Strings](https://neetcode.io/problems/multiply-strings/)
 - [Detect Squares](https://neetcode.io/problems/count-squares/)
+
+[Sparkle Emoji 3D](https://sketchfab.com/3d-models/sparkle-emoji-3d-cc036a641f99490e95bde0098c85ab29) by Azterisk, licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
