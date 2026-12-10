@@ -5,7 +5,7 @@ description: All 150 NeetCode practice problems grouped by topic.
 color: "#da7af6"
 titleModel: /models/sparkle-emoji-3d.glb
 titleModelFrontView: true
-titleModelWireframe: true
+titleModelWireframe: false
 titleModelZoom: 0.65
 ---
 
