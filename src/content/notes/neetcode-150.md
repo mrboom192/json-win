@@ -4,6 +4,7 @@ date: 2026-12-10
 description: All 150 NeetCode practice problems grouped by topic.
 color: "#F97316"
 titleModel: /models/sparkle-emoji-3d.glb
+titleModelFrontView: true
 titleModelZoom: 0.65
 ---
 

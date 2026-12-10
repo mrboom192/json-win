@@ -5,6 +5,7 @@ description: A 30-day C++17 coding interview plan with linked practice problems 
 color: "#EA4335"
 draft: false
 titleModel: /models/google-logo.glb
+titleModelFrontView: true
 titleModelZoom: 0.65
 ---
 

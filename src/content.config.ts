@@ -22,6 +22,7 @@ const postCollection = (base: string) =>
         imageAlt: z.string().default(""),
         titleModel: z.string().optional(),
         titleModelRotation: z.number().finite().default(0),
+        titleModelFrontView: z.boolean().default(false),
         titleModelZoom: z.number().finite().min(0.25).max(4).default(1),
         titleModelWireframe: z.boolean().default(false),
         titleModelWireframeStyle: z
