@@ -257,7 +257,7 @@ class TitleModelViewer extends HTMLElement {
         pivot.add(orientation);
         pivot.scale.setScalar(1 / radius);
         scene.add(pivot);
-        if (this.hasAttribute("front-view")) {
+        if (this.getAttribute("front-view") === "true") {
           camera.position.set(0, 0, 8);
         } else {
           camera.position.set(1, 0.65, 1.4).normalize().multiplyScalar(8);
